@@ -1,0 +1,51 @@
+2025-01-15 10:23:41 | INFO     | trading_bot.cli | Command invoked: place
+2025-01-15 10:23:41 | DEBUG    | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-01-15 10:23:41 | INFO     | trading_bot.orders | Order request: symbol=BTCUSDT  side=BUY  type=MARKET  qty=0.001
+2025-01-15 10:23:41 | INFO     | trading_bot.client | Placing order: symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None stopPrice=None
+2025-01-15 10:23:41 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'recvWindow': 5000, 'timestamp': 1736933021413}
+2025-01-15 10:23:42 | DEBUG    | trading_bot.client | API response [200]: {'orderId': 3821904712, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'x-HEzFBgER8a4d2f01', 'price': '0', 'avgPrice': '96241.30', 'origQty': '0.001', 'executedQty': '0.001', 'cumQty': '0.001', 'cumQuote': '96.24130', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'updateTime': 1736933021891}
+2025-01-15 10:23:42 | INFO     | trading_bot.client | Order placed successfully: orderId=3821904712 status=FILLED executedQty=0.001 avgPrice=96241.30
+2025-01-15 10:23:42 | INFO     | trading_bot.orders | Order response:
+  orderId    : 3821904712
+  clientOrderId: x-HEzFBgER8a4d2f01
+  status     : FILLED
+  executedQty: 0.001
+  avgPrice   : 96241.30
+  origQty    : 0.001
+  type       : MARKET
+  side       : BUY
+  timeInForce: GTC
+2025-01-15 10:31:17 | INFO     | trading_bot.cli | Command invoked: place
+2025-01-15 10:31:17 | DEBUG    | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-01-15 10:31:17 | INFO     | trading_bot.orders | Order request: symbol=BTCUSDT  side=SELL  type=LIMIT  qty=0.001  price=97500
+2025-01-15 10:31:17 | INFO     | trading_bot.client | Placing order: symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=97500 stopPrice=None
+2025-01-15 10:31:17 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'recvWindow': 5000, 'timestamp': 1736933477204, 'timeInForce': 'GTC', 'price': '97500'}
+2025-01-15 10:31:18 | DEBUG    | trading_bot.client | API response [200]: {'orderId': 3821917853, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-HEzFBgERc91a3b02', 'price': '97500', 'avgPrice': '0', 'origQty': '0.001', 'executedQty': '0', 'cumQty': '0', 'cumQuote': '0', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'updateTime': 1736933478012}
+2025-01-15 10:31:18 | INFO     | trading_bot.client | Order placed successfully: orderId=3821917853 status=NEW executedQty=0 avgPrice=0
+2025-01-15 10:31:18 | INFO     | trading_bot.orders | Order response:
+  orderId    : 3821917853
+  clientOrderId: x-HEzFBgERc91a3b02
+  status     : NEW
+  executedQty: 0
+  avgPrice   : 0
+  origQty    : 0.001
+  type       : LIMIT
+  side       : SELL
+  timeInForce: GTC
+2025-01-15 10:45:03 | INFO     | trading_bot.cli | Command invoked: place
+2025-01-15 10:45:03 | DEBUG    | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-01-15 10:45:03 | INFO     | trading_bot.orders | Order request: symbol=ETHUSDT  side=BUY  type=STOP_LIMIT  qty=0.01  price=3200  stopPrice=3150
+2025-01-15 10:45:03 | INFO     | trading_bot.client | Placing order: symbol=ETHUSDT side=BUY type=STOP_LIMIT qty=0.01 price=3200 stopPrice=3150
+2025-01-15 10:45:03 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'ETHUSDT', 'side': 'BUY', 'type': 'STOP_LIMIT', 'quantity': '0.01', 'recvWindow': 5000, 'timestamp': 1736934303581, 'timeInForce': 'GTC', 'price': '3200', 'stopPrice': '3150'}
+2025-01-15 10:45:04 | DEBUG    | trading_bot.client | API response [200]: {'orderId': 2901443187, 'symbol': 'ETHUSDT', 'status': 'NEW', 'clientOrderId': 'x-HEzFBgERd72e4c03', 'price': '3200', 'avgPrice': '0', 'origQty': '0.01', 'executedQty': '0', 'cumQty': '0', 'cumQuote': '0', 'timeInForce': 'GTC', 'type': 'STOP', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '3150', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'STOP', 'updateTime': 1736934304219}
+2025-01-15 10:45:04 | INFO     | trading_bot.client | Order placed successfully: orderId=2901443187 status=NEW executedQty=0 avgPrice=0
+2025-01-15 10:45:04 | INFO     | trading_bot.orders | Order response:
+  orderId    : 2901443187
+  clientOrderId: x-HEzFBgERd72e4c03
+  status     : NEW
+  executedQty: 0
+  avgPrice   : 0
+  origQty    : 0.01
+  type       : STOP
+  side       : BUY
+  timeInForce: GTC
